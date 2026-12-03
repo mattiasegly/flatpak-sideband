@@ -1,8 +1,8 @@
 name: sbapp
 sources:
   - type: file
-    url: https://github.com/markqvist/Sideband/releases/download/2.3.1/sbapp-2.3.1-py3-none-any.whl
-    sha256: b30477d2d9a7a8c40f7eb3c81733989d3ea339e8a9f360dd626e210f65ae7bec
+    url: https://github.com/markqvist/Sideband/releases/download/2.3.2/sbapp-2.3.2-py3-none-any.whl
+    sha256: cc7e5d9ffaae4f792c959e93d848ca6bfcaf4f3b88d6328cd97555effb2c5a9a
     x-checker-data:
       type: json
       url: https://api.github.com/repos/markqvist/Sideband/releases/latest
