@@ -1,8 +1,8 @@
 name: rns
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/b1/df/c8ad51a9b2b7af893290fa06b8de272507800642808120fb8d5c3e4c3fa2/rns-1.6.1-0-py3-none-any.whl
-    sha256: f276cb7d818df5cfd6ecc59a8a4f3344e47d46acdfdb48e75537400309547959
+    url: https://files.pythonhosted.org/packages/75/77/e10faf13d5ca573efc14c97e5c69622d5160b1395e03a97a3ccd6be8e4ed/rns-1.6.2-py3-none-any.whl
+    sha256: 37257114f991c6d7717c94a4969dc549e46d1d1635f1c83e9d03065ddb200e16
     x-checker-data:
       name: rns
       packagetype: bdist_wheel
