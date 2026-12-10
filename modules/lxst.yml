@@ -1,8 +1,8 @@
 name: lxst
 sources:
   - type: file
-    url: https://files.pythonhosted.org/packages/87/70/c529861fbc98398195956c687994060c825eb5854c9e40d94492f47b54ad/lxst-0.6.1-py3-none-any.whl
-    sha256: 824abfb95a8ed38adf9eb81cf19f8b320ece8376992cc1528fb31e72c8798998
+    url: https://files.pythonhosted.org/packages/7a/7e/e07f638054b4888b700daf1977a8803ff5b5705c094c8b5ad016a41f14a6/lxst-0.6.2-py3-none-any.whl
+    sha256: 6e4822d3e70fa08f12ecee8514033f88b07af75ed4ea7fa21b5e7f4304bd9428
     x-checker-data:
       name: lxst
       packagetype: bdist_wheel
